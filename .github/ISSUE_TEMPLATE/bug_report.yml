@@ -1,0 +1,49 @@
+name: Bug report
+description: Something in LifeSmart does not work as expected.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Do not paste API keys, Firebase config, or passwords.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Sign in as …
+        2. Open …
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Start / login / account
+        - Stock trading and portfolios
+        - Group market simulation
+        - Investing course
+        - Admin (users, codes, assignments)
+        - Setup or build
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on desktop, or Safari on iPhone
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots of the UI are welcome. Redact emails and account identifiers.
